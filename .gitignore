@@ -1,0 +1,94 @@
+# Build artifacts & caches
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.cache/
+*.DerivedDataCache/
+
+# Visual Studio / Rider / Xcode / VSCode
+.vs/
+.idea/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.sln
+*.sdf
+*.suo
+*.opensdf
+*.user
+*.userprefs
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xcuserdata/
+
+# Crash reports & autosaves
+Saved/Autosaves/
+Saved/Backup/
+Saved/Crashes/
+Saved/Logs/
+
+# Local settings
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultEditorSettings.ini
+
+# Build outputs & packaged games
+Build/Receipts/
+Build/InstalledBuild.xml
+*_BuildData.uasset
+*.target
+*.modules
+*.pdb
+*.obj
+*.ipdb
+*.iobj
+*.gen.cpp
+*.generated.h
+*.pri
+*.app
+*.apk
+*.ipa
+*.dsym/
+*.dSYM/
+*.app.dSYM/
+*.dylib
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.target.json
+*.ubt
+*.rsp
+
+# Asset manager derived files
+*.pak
+*.ucas
+*.utoc
+*.ucas.tmp
+*.utoc.tmp
+*_P.pak
+*_opt.pak
+*_Windows.pak
+*_Linux.pak
+*_Android.pak
+*_IOS.pak
+
+# Cooked data:
+Saved/Cooked/
+Saved/StagedBuilds/
+Saved/UnrealPak/
+
+# Plugin build artifacts inside Plugins/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+~$*
